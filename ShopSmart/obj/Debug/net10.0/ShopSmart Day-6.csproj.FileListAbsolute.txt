@@ -1,0 +1,14 @@
+D:\Divyesh\GitLab-Directory\divyeshkumar\C#\ShopSmart Day-6\bin\Debug\net10.0\ShopSmart Day-6.exe
+D:\Divyesh\GitLab-Directory\divyeshkumar\C#\ShopSmart Day-6\bin\Debug\net10.0\ShopSmart Day-6.deps.json
+D:\Divyesh\GitLab-Directory\divyeshkumar\C#\ShopSmart Day-6\bin\Debug\net10.0\ShopSmart Day-6.runtimeconfig.json
+D:\Divyesh\GitLab-Directory\divyeshkumar\C#\ShopSmart Day-6\bin\Debug\net10.0\ShopSmart Day-6.dll
+D:\Divyesh\GitLab-Directory\divyeshkumar\C#\ShopSmart Day-6\bin\Debug\net10.0\ShopSmart Day-6.pdb
+D:\Divyesh\GitLab-Directory\divyeshkumar\C#\ShopSmart Day-6\obj\Debug\net10.0\ShopSmart Day-6.GeneratedMSBuildEditorConfig.editorconfig
+D:\Divyesh\GitLab-Directory\divyeshkumar\C#\ShopSmart Day-6\obj\Debug\net10.0\ShopSmart Day-6.AssemblyInfoInputs.cache
+D:\Divyesh\GitLab-Directory\divyeshkumar\C#\ShopSmart Day-6\obj\Debug\net10.0\ShopSmart Day-6.AssemblyInfo.cs
+D:\Divyesh\GitLab-Directory\divyeshkumar\C#\ShopSmart Day-6\obj\Debug\net10.0\ShopSmart Day-6.csproj.CoreCompileInputs.cache
+D:\Divyesh\GitLab-Directory\divyeshkumar\C#\ShopSmart Day-6\obj\Debug\net10.0\ShopSmart Day-6.dll
+D:\Divyesh\GitLab-Directory\divyeshkumar\C#\ShopSmart Day-6\obj\Debug\net10.0\refint\ShopSmart Day-6.dll
+D:\Divyesh\GitLab-Directory\divyeshkumar\C#\ShopSmart Day-6\obj\Debug\net10.0\ShopSmart Day-6.pdb
+D:\Divyesh\GitLab-Directory\divyeshkumar\C#\ShopSmart Day-6\obj\Debug\net10.0\ShopSmart Day-6.genruntimeconfig.cache
+D:\Divyesh\GitLab-Directory\divyeshkumar\C#\ShopSmart Day-6\obj\Debug\net10.0\ref\ShopSmart Day-6.dll

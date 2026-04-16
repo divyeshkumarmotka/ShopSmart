@@ -1,0 +1,28 @@
+C:\Users\motka\OneDrive\Desktop\ShopSmart Day-5\bin\Debug\net10.0\ShopSmart.exe
+C:\Users\motka\OneDrive\Desktop\ShopSmart Day-5\bin\Debug\net10.0\ShopSmart.deps.json
+C:\Users\motka\OneDrive\Desktop\ShopSmart Day-5\bin\Debug\net10.0\ShopSmart.runtimeconfig.json
+C:\Users\motka\OneDrive\Desktop\ShopSmart Day-5\bin\Debug\net10.0\ShopSmart.dll
+C:\Users\motka\OneDrive\Desktop\ShopSmart Day-5\bin\Debug\net10.0\ShopSmart.pdb
+C:\Users\motka\OneDrive\Desktop\ShopSmart Day-5\obj\Debug\net10.0\ShopSmart.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\motka\OneDrive\Desktop\ShopSmart Day-5\obj\Debug\net10.0\ShopSmart.AssemblyInfoInputs.cache
+C:\Users\motka\OneDrive\Desktop\ShopSmart Day-5\obj\Debug\net10.0\ShopSmart.AssemblyInfo.cs
+C:\Users\motka\OneDrive\Desktop\ShopSmart Day-5\obj\Debug\net10.0\ShopSmart.csproj.CoreCompileInputs.cache
+C:\Users\motka\OneDrive\Desktop\ShopSmart Day-5\obj\Debug\net10.0\ShopSmart.dll
+C:\Users\motka\OneDrive\Desktop\ShopSmart Day-5\obj\Debug\net10.0\refint\ShopSmart.dll
+C:\Users\motka\OneDrive\Desktop\ShopSmart Day-5\obj\Debug\net10.0\ShopSmart.pdb
+C:\Users\motka\OneDrive\Desktop\ShopSmart Day-5\obj\Debug\net10.0\ShopSmart.genruntimeconfig.cache
+C:\Users\motka\OneDrive\Desktop\ShopSmart Day-5\obj\Debug\net10.0\ref\ShopSmart.dll
+C:\Users\divyeshkumar.motka\Downloads\ShopSmart Day-6-20260324T101629Z-3-001\ShopSmart Day-6\bin\Debug\net10.0\ShopSmart.exe
+C:\Users\divyeshkumar.motka\Downloads\ShopSmart Day-6-20260324T101629Z-3-001\ShopSmart Day-6\bin\Debug\net10.0\ShopSmart.deps.json
+C:\Users\divyeshkumar.motka\Downloads\ShopSmart Day-6-20260324T101629Z-3-001\ShopSmart Day-6\bin\Debug\net10.0\ShopSmart.runtimeconfig.json
+C:\Users\divyeshkumar.motka\Downloads\ShopSmart Day-6-20260324T101629Z-3-001\ShopSmart Day-6\bin\Debug\net10.0\ShopSmart.dll
+C:\Users\divyeshkumar.motka\Downloads\ShopSmart Day-6-20260324T101629Z-3-001\ShopSmart Day-6\bin\Debug\net10.0\ShopSmart.pdb
+C:\Users\divyeshkumar.motka\Downloads\ShopSmart Day-6-20260324T101629Z-3-001\ShopSmart Day-6\obj\Debug\net10.0\ShopSmart.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\divyeshkumar.motka\Downloads\ShopSmart Day-6-20260324T101629Z-3-001\ShopSmart Day-6\obj\Debug\net10.0\ShopSmart.AssemblyInfoInputs.cache
+C:\Users\divyeshkumar.motka\Downloads\ShopSmart Day-6-20260324T101629Z-3-001\ShopSmart Day-6\obj\Debug\net10.0\ShopSmart.AssemblyInfo.cs
+C:\Users\divyeshkumar.motka\Downloads\ShopSmart Day-6-20260324T101629Z-3-001\ShopSmart Day-6\obj\Debug\net10.0\ShopSmart.csproj.CoreCompileInputs.cache
+C:\Users\divyeshkumar.motka\Downloads\ShopSmart Day-6-20260324T101629Z-3-001\ShopSmart Day-6\obj\Debug\net10.0\ShopSmart.dll
+C:\Users\divyeshkumar.motka\Downloads\ShopSmart Day-6-20260324T101629Z-3-001\ShopSmart Day-6\obj\Debug\net10.0\refint\ShopSmart.dll
+C:\Users\divyeshkumar.motka\Downloads\ShopSmart Day-6-20260324T101629Z-3-001\ShopSmart Day-6\obj\Debug\net10.0\ShopSmart.pdb
+C:\Users\divyeshkumar.motka\Downloads\ShopSmart Day-6-20260324T101629Z-3-001\ShopSmart Day-6\obj\Debug\net10.0\ShopSmart.genruntimeconfig.cache
+C:\Users\divyeshkumar.motka\Downloads\ShopSmart Day-6-20260324T101629Z-3-001\ShopSmart Day-6\obj\Debug\net10.0\ref\ShopSmart.dll

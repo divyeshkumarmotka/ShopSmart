@@ -1,0 +1,11 @@
+ProductId,ProductName,Category,Price,StockQty,Rating,Type,Weight,DownloadUrl
+11,Samsung Galaxy S25,Electronics,69999,30,4.7,Physical,0.18,
+12,Django for Beginners,Books,799,999,4.6,Digital,,https://example.com/django.pdf
+13,Adidas Running Shoes,Clothing,3499,65,4.3,Physical,0.72,
+14,Sony WH-1000XM5,Electronics,29999,20,4.8,Physical,0.25,
+15,Python Crash Course,Books,599,500,4.7,Digital,,https://example.com/python.pdf
+16,Nike Air Max,Clothing,8999,45,4.4,Physical,0.65,
+17,iPad Pro 12.9,Electronics,109999,15,4.9,Physical,0.68,
+18,AWS Cloud Guide,Books,1299,800,4.5,Digital,,https://example.com/aws.pdf
+19,Levi's Jeans,Clothing,4499,80,4.2,Physical,0.55,
+20,MacBook Air M2,Electronics,119999,10,4.9,Physical,1.24,
